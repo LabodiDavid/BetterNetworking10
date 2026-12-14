@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.2
+
+- Rebuilt for Valheim 1.0.32 (network version 42).
+- No functional changes.
+
 ## 1.3.1
 
 - Rebuilt for Valheim 1.0.21 (network version 41) & BepInExPack 5.4.2360.
